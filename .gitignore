@@ -1,0 +1,33 @@
+# Entornos
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secretos
+.env
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Salidas del flujo
+salida/
+proceso/
+archivados/
+revisar/
+
+# SO / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+key
+key.pub
+.env
+.venv/
