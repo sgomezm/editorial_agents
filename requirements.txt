@@ -1,0 +1,17 @@
+python-dotenv
+openai
+anthropic
+watchdog
+python-docx
+pydantic
+markdown
+rich
+typer
+sqlalchemy
+python-dotenv
+openai
+anthropic
+watchdog
+python-docx
+pydantic
+markdown

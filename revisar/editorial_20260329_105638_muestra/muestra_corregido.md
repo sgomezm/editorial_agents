@@ -1,0 +1,1 @@
+[MODO PRUEBA] Texto corregido de ejemplo.
